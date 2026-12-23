@@ -89,10 +89,20 @@ Verified locally:
 
 The approved hybrid uses Concept A’s dashboard structure with Concept B’s storytelling approach. The visual system is black (`#000000`), near-black sections (`#0A0A0A`), card surfaces (`#0F0F0F`), subtle `#141414`–`#1F1F1F` gradients, red accent (`#FF2A2A`) and Inter typography. CSS transitions are restrained and disabled for users who request reduced motion.
 
-The app is a bundled, read-only report. It does not expose a file upload or free-text input control, so malformed, empty and long-input behavior is verified at the parser/test boundary rather than through a public upload form. Physical devices, screen readers, formal WCAG tooling, and a timed one-minute user study remain outside this local QA pass. Local commit creation is complete; the public repository and Vercel targets remain pending confirmation.
+The app is a bundled, read-only report. It does not expose a file upload or free-text input control, so malformed, empty and long-input behavior is verified at the parser/test boundary rather than through a public upload form. Physical devices, screen readers, formal WCAG tooling, and a timed one-minute user study remain outside this local QA pass.
 
 ## Genuine AI-generated mistakes corrected
 
 - An early financial test assumed one invalid finding per synthetic row. A row with both an unknown form and a missing date correctly produced two findings. The assertion was changed to verify the exact evidence rows and explanations.
 - The first long-input QA assertion looked for a nested `raw` property on an original source row. The report contract keeps original rows in `records` and the normalized wrapper in `normalized`; the assertion was corrected to inspect `normalized[0].raw` without changing application behavior.
+
+## Final delivery checklist
+
+- Live website: [https://filesure-six.vercel.app/](https://filesure-six.vercel.app/)
+- Public GitHub repository: [https://github.com/Brajesh2244/FileSure](https://github.com/Brajesh2244/FileSure)
+- Final pushed commit: `4af5d94aa5815f22b4ff1667e48d22f345587de`
+- AI-chat archive: retain the original unedited conversation separately on D drive as required by the assignment. Do not publish private chat attachments or credentials.
+- Video requirement: record the requested walkthrough independently if the assignment form requires one. No video was fabricated or submitted by this project.
+- Final checks: 33/33 tests, TypeScript, production build, local browser QA and public desktop/mobile verification passed.
+- Known limitations: no public upload form, formal screen-reader audit, physical-device certification or timed reader study.
 

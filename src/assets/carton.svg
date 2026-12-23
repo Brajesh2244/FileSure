@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 440" fill="none">
+  <defs>
+    <linearGradient id="lid" x2=".75" y2="1">
+      <stop stop-color="#191919"/><stop offset=".56" stop-color="#414141"/><stop offset="1" stop-color="#252525"/>
+    </linearGradient>
+    <linearGradient id="front" x2=".85" y2=".65">
+      <stop stop-color="#313131"/><stop offset="1" stop-color="#121212"/>
+    </linearGradient>
+    <linearGradient id="side" x2=".92" y2=".2">
+      <stop stop-color="#0b0b0b"/><stop offset=".67" stop-color="#191919"/><stop offset="1" stop-color="#332120"/>
+    </linearGradient>
+    <linearGradient id="tape" x2=".2" y2="1">
+      <stop stop-color="#ff5b50"/><stop offset=".4" stop-color="#ff2a2a"/><stop offset="1" stop-color="#cd1010"/>
+    </linearGradient>
+    <linearGradient id="strip" x2=".05" y2="1">
+      <stop stop-color="#ed201d"/><stop offset="1" stop-color="#850c0b"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#ff2a2a" stop-opacity=".42"/><stop offset="1" stop-color="#ff2a2a" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="fade">
+      <stop offset=".28" stop-color="white"/><stop offset="1" stop-color="white" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="falloff"><ellipse cx="300" cy="241" rx="310" ry="198" fill="url(#fade)"/></mask>
+    <pattern id="grid" width="96" height="48" patternUnits="userSpaceOnUse">
+      <path d="M0 0 96 48M96 0 0 48" stroke="#ff2a2a" stroke-opacity=".44" stroke-width=".8"/>
+    </pattern>
+    <pattern id="ribs" width="3" height="3" patternUnits="userSpaceOnUse">
+      <path d="M0 0v3" stroke="white" stroke-opacity=".13"/>
+    </pattern>
+    <pattern id="bars" width="13" height="26" patternUnits="userSpaceOnUse">
+      <path d="M1 0v26M7 0v26" stroke="#080808" stroke-width="2"/>
+      <path d="M4 0v26M10 0v26M12 0v26" stroke="#080808"/>
+    </pattern>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency=".86" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComposite in2="SourceGraphic" operator="in"/>
+    </filter>
+    <g id="cross" stroke="#ff4545" stroke-width="1.5"><path d="M-5 0H5M0-5V5"/></g>
+    <g id="arrow" fill="#aaa"><path d="M0 0h4v-15h4L2-22l-6 7h4z"/></g>
+  </defs>
+  <ellipse cx="355" cy="242" rx="256" ry="202" fill="url(#glow)" opacity=".64"/>
+  <g mask="url(#falloff)">
+    <path fill="url(#grid)" d="M0 0h600v440H0z"/>
+    <path stroke="#ff2a2a" d="m300 173 220 110-220 110L80 283Z" opacity=".85"/>
+    <path stroke="#ff4c4c" d="M80 283V108l220-110 220 110v175M80 108l220 110 220-110M300 218v175" stroke-dasharray="3 6" opacity=".65"/>
+  </g>
+  <use href="#cross" x="80" y="283"/><use href="#cross" x="520" y="283"/>
+  <use href="#cross" x="300" y="393"/><use href="#cross" x="80" y="108"/><use href="#cross" x="520" y="108"/>
+  <path d="m300 186 192 96-192 96-192-96z" fill="#000"/>
+  <!-- Each face uses a local square coordinate system. -->
+  <g transform="matrix(1 .5 0 1 120 130)">
+    <path d="M0 0h180v152H0z" fill="url(#front)" stroke="#545454"/>
+    <path d="M0 0h180v152H0z" fill="url(#ribs)"/>
+    <path d="M0 5h180M0 148h180" stroke="#000" opacity=".76"/>
+    <path d="M70 0h40v51l-5-2-4 3-4-3-4 3-4-3-5 3-5-3-5 3-4-3z" fill="url(#strip)"/>
+    <path d="M0 0h180" stroke="#888" opacity=".6"/>
+    <g transform="translate(17 77)">
+      <rect width="69" height="53" rx="2" fill="#c7c6c1"/>
+      <path d="M6 7h32M6 12h21M54 8h9" stroke="#222" stroke-width="2"/>
+      <path d="M6 16h56M6 46h56" stroke="#222" stroke-width=".8"/>
+      <path d="M6 22h56v19H6z" fill="url(#bars)"/>
+    </g>
+    <use href="#arrow" x="138" y="128"/><use href="#arrow" x="153" y="128"/>
+    <path d="M130 132h35" stroke="#aaa" stroke-width="2"/>
+  </g>
+  <g transform="matrix(1 -.5 0 1 300 220)">
+    <path d="M0 0h180v152H0z" fill="url(#side)" stroke="#55302f"/>
+    <path d="M0 0h180v152H0z" fill="url(#ribs)" opacity=".5"/>
+    <path d="M0 5h180M0 148h180" stroke="#000"/>
+    <path d="M180 1v150" stroke="#ff5348" stroke-opacity=".57"/>
+    <g fill="#fa3029" transform="translate(61 48)">
+      <path d="m0 15 29-15 29 15-29 15zM0 23l29 15 29-15v10L29 48 0 33zM0 41l29 15 29-15v10L29 66 0 51z"/>
+    </g>
+  </g>
+  <path d="M300 40 480 130 300 220 120 130Z" stroke="#787878" fill="url(#lid)"/>
+  <path d="M190 165 370 75 410 95 230 185Z" fill="url(#tape)"/>
+  <path d="m210 175 180-90" stroke="#550000" opacity=".6" stroke-width="1.8"/>
+  <path d="m211 176 180-90M190 165l40 20" stroke="#ff9a90" opacity=".68"/>
+  <path d="M120 130 300 40l180 90v152l-180 90-180-90Z" fill="white" filter="url(#grain)" opacity=".11"/>
+</svg>

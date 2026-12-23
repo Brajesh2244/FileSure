@@ -100,7 +100,7 @@ The app is a bundled, read-only report. It does not expose a file upload or free
 
 - Live website: [https://filesure-six.vercel.app/](https://filesure-six.vercel.app/)
 - Public GitHub repository: [https://github.com/Brajesh2244/FileSure](https://github.com/Brajesh2244/FileSure)
-- Final pushed commit: `4af5d94aa5815f22b4ff1667e48d22f345587de`
+- Application delivery commit: `4af5d94aa5815f22b4ff1667e48d22f345587de`; latest documentation/ignore update: `038b77608fce6f92ea28643e198b6d371ed5ad1a`
 - AI-chat archive: retain the original unedited conversation separately on D drive as required by the assignment. Do not publish private chat attachments or credentials.
 - Video requirement: record the requested walkthrough independently if the assignment form requires one. No video was fabricated or submitted by this project.
 - Final checks: 33/33 tests, TypeScript, production build, local browser QA and public desktop/mobile verification passed.

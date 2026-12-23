@@ -589,7 +589,7 @@ The exact next phase is **Phase 7 — final delivery after repository and hostin
 
 ## 15. Phase 7 • Public delivery
 
-**Completed 23 December 2026, 18:27 IST.** The user authorized creation of the public repository and Vercel project. The existing local commit `4af5d94aa5815f22b4ff1667e48d22f345587de` was pushed without rewriting history.
+**Completed 23 December 2026, 18:27 IST.** The user authorized creation of the public repository and Vercel project. The existing application commit `4af5d94aa5815f22b4ff1667e48d22f345587de` was pushed without rewriting history. Documentation and ignore-rule follow-ups are in `7f89df6` and `038b776`.
 
 ### Delivery links
 

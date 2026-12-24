@@ -1,0 +1,277 @@
+Continue the FileSure project from Phase 1.
+
+Before proceeding, read:
+
+- AGENTS.md
+- PROJECT_CONTEXT.md
+- docs/DATA_ANALYSIS.md
+- data/filings.json
+
+Verify that Phase 1 has been completed successfully.
+Preserve all existing work and decisions.
+
+PHASE 2 — UI/UX Research and Design Planning
+
+OBJECTIVE
+
+Design a professional financial storytelling webpage
+that allows a business owner to understand the company's
+history, financial performance and data quality issues
+within 60 seconds.
+
+The experience should feel like a thoughtfully designed
+financial intelligence product suitable for FileSure's
+actual customers.
+
+1. DESIGN RESEARCH
+
+If internet access is available, research relevant
+design patterns from:
+
+- FileSure (filesure.in)
+- Screener.in
+- Tofler
+- Stripe Dashboard
+- Vercel Dashboard
+- Linear
+- shadcn/ui
+- Tremor
+
+Study their information hierarchy, financial charts,
+typography, spacing, navigation and responsive layouts.
+
+Provide reference URLs and explain which design patterns
+would benefit our application.
+
+Do not directly copy proprietary designs, branding,
+source code or assets.
+
+If browsing is unavailable, explicitly mention this.
+Do not claim to have researched websites you cannot access.
+
+2. DESIGN DIRECTION
+
+I prefer a professional, modern and minimal financial
+intelligence interface.
+
+Consider:
+
+- Light theme with subtle neutral backgrounds.
+- White content surfaces.
+- Deep navy or charcoal typography.
+- Restrained purple accents inspired by FileSure.
+- Green and red for financial performance.
+- Amber for data quality warnings.
+- Consistent spacing and alignment.
+- Refined typography using Inter or a suitable alternative.
+- Subtle borders and minimal shadows.
+- Professional icons instead of emojis.
+- Consistent Indian currency formatting.
+
+Avoid excessive gradients, decorative animations,
+oversized headings, unnecessary glassmorphism,
+generic AI-generated layouts and excessive cards.
+
+Every visual element should serve a meaningful purpose.
+
+3. INFORMATION ARCHITECTURE
+
+Propose a single-page experience containing the following
+sections where appropriate.
+
+A. Company Overview
+
+- Company name
+- Incorporation date
+- Available company information
+- Reporting period
+- Clear fictional-data disclaimer
+
+B. Executive Summary
+
+A short, plain-language business narrative explaining
+the company's journey, major financial changes and
+important uncertainties.
+
+Generate insights deterministically from the dataset.
+Do not require external AI APIs.
+
+C. Financial Highlights
+
+Consider displaying:
+
+- Latest reported revenue
+- Latest reported profit
+- Profit margin
+- Available financial years
+
+Avoid misleading growth percentages when underlying
+financial records are unreliable.
+
+D. Financial Performance
+
+Design a clear visualization of revenue and profit
+across financial years.
+
+Consider:
+
+- Interactive tooltips
+- Clearly distinguishable financial metrics
+- Negative profit representation
+- Missing financial year representation
+- Revised filing indicators
+- Suspicious financial value annotations
+- Accessible alternative data table
+
+Ensure the chart remains readable despite large differences
+between revenue and profit values.
+
+Explain which chart type is most appropriate and why.
+
+E. Company Journey
+
+Design a chronological timeline covering:
+
+- Incorporation
+- Financial milestones
+- Share allotments
+- Director changes
+- Loan-related filings
+- Annual returns
+- Other significant events
+
+Keep financial years separate from actual filing dates.
+
+F. Data Quality and Transparency
+
+Provide a clearly discoverable section explaining:
+
+- Duplicate records
+- Revised financial statements
+- Missing financial periods
+- Inconsistent date formats
+- Mixed monetary units
+- Suspicious financial values
+- Unusual loan filing chronology
+- Additional verified data issues
+
+Each issue should communicate:
+
+- What was found
+- Why it matters
+- How it was handled
+- Relevant source filing IDs
+
+Distinguish confirmed errors from suspected anomalies.
+
+G. Source Records
+
+Consider a compact expandable section for users who
+want to inspect original filing information.
+
+Keep technical details secondary to the business story.
+
+4. RESPONSIVE DESIGN
+
+Plan layouts for:
+
+- Mobile: 360px and 390px
+- Tablet: 768px
+- Laptop: 1366px
+- Desktop: 1440px and above
+
+Ensure:
+
+- No unintended horizontal scrolling.
+- Readable financial figures.
+- Touch-friendly interactions.
+- Responsive charts and tooltips.
+- Proper handling of long company names.
+- Keyboard accessibility.
+- Sufficient colour contrast.
+- Information is understandable without relying on colour alone.
+
+5. EDGE CASE DESIGN
+
+Explain how the interface will handle:
+
+- Empty datasets
+- Malformed JSON
+- Missing financial values
+- Negative financial values
+- Unknown monetary units
+- Extremely large figures
+- Very long text
+- Missing financial years
+- Conflicting records
+- Invalid dates
+
+6. TECHNOLOGY AND ARCHITECTURE
+
+Evaluate the following proposed stack:
+
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
+- Recharts
+- Lucide React
+- Vitest
+- Vercel
+
+Recommend the smallest practical dependency set.
+
+Propose a simple component structure and data-processing
+architecture that separates financial calculations,
+data validation and presentation.
+
+Avoid overengineering.
+
+7. DESIGN DELIVERABLES
+
+Prepare two distinct design concepts:
+
+Concept A:
+A modern financial intelligence dashboard.
+
+Concept B:
+A narrative-first company storytelling experience.
+
+For each concept, provide:
+
+- Proposed visual hierarchy
+- Desktop layout
+- Mobile layout
+- Colour palette with HEX codes
+- Typography
+- Component arrangement
+- Chart recommendations
+- Advantages and disadvantages
+- Suitability for the official assignment
+
+Recommend the strongest approach or a justified
+combination of both concepts.
+
+If visual preview capabilities are available, create
+lightweight desktop and mobile design mockups using
+the actual supplied company data for review.
+
+Save design documentation in:
+
+docs/UI_UX_PLAN.md
+
+Keep all project-related files inside D:\FileSure.
+
+8. RESTRICTIONS
+
+Do not implement the production application yet.
+Do not install dependencies.
+Do not scaffold the frontend.
+Do not modify the original JSON.
+Do not commit, push or deploy anything.
+Do not introduce unnecessary features.
+
+Stop after completing design research, design proposals,
+architecture planning and any available design previews.
+
+Wait for my design approval before implementation.

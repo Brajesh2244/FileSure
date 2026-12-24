@@ -1,0 +1,261 @@
+I am building a take-home assignment for the AI Builder
+Internship at FileSure India.
+
+Project Title: A Company's Story
+
+I want to develop this project incrementally, following
+professional engineering practices while keeping the
+implementation simple, maintainable and easy to explain
+during a live technical interview.
+
+PHASE 1 — Workspace Setup and Data Analysis
+
+1. WORKSPACE CONFIGURATION
+
+Create and use the following directory on my local
+Windows machine:
+
+D:\FileSure
+
+All project-related files, dependencies, build outputs
+and configurable package caches should remain on D drive.
+
+- Do not create project files on C drive.
+- Do not create a virtual or cloud workspace.
+- Do not modify global system configurations.
+- Preserve existing project files.
+- Verify local D drive access before proceeding.
+
+If the directory already exists, inspect it and continue
+without unnecessarily recreating files.
+
+2. PROJECT REQUIREMENTS
+
+FileSure provides statutory filings of a fictional Indian
+company in JSON format.
+
+The objective is to transform these raw filings into a
+single, visually appealing, responsive webpage that a
+business owner can understand within one minute.
+
+The application must:
+
+- Tell the company's story year by year.
+- Visualize revenue and profit changes.
+- Identify hidden problems in the supplied dataset.
+- Explain transparently how each problem was handled.
+- Work equally well on mobile and desktop.
+- Handle empty, incorrect and excessively long inputs.
+- Provide a professional experience suitable for chartered
+  accountants, lawyers and business owners.
+
+Design quality is equally important as code quality.
+
+The final application will be deployed publicly using
+free hosting and maintained in a public GitHub repository.
+
+3. PERSISTENT PROJECT CONTEXT
+
+Create the following project structure:
+
+D:\FileSure
+    AGENTS.md
+    PROJECT_CONTEXT.md
+    data\
+        filings.json
+    docs\
+        PROMPT_LOG.md
+        DATA_ANALYSIS.md
+
+AGENTS.md:
+
+Maintain permanent working instructions for this project.
+Require every future session to read PROJECT_CONTEXT.md
+before continuing development.
+
+PROJECT_CONTEXT.md:
+
+Maintain a cumulative project context containing:
+
+- Project overview
+- Original requirements
+- Development constraints
+- Current development phase
+- Technology decisions and justification
+- Project structure
+- Completed tasks
+- Pending tasks
+- Known issues
+- Errors and corrections
+- Verification results
+- Next recommended steps
+
+Keep this document updated after each meaningful phase
+so that development can resume without losing context.
+
+PROMPT_LOG.md:
+
+Maintain an append-only chronological record containing:
+
+- Prompt number
+- Original user prompt
+- Verified date and time when available
+- Objective
+- Actions performed
+- Files created or modified
+- Verification results
+- Problems encountered
+- Decisions made
+- Remaining work
+
+Include this initial prompt as well.
+
+Never fabricate previous prompts, timestamps, results
+or completed work. Do not record credentials, private
+access links or sensitive information.
+
+Preserve the original AI conversations separately for
+the assignment's mandatory unedited chat submission.
+
+DATA_ANALYSIS.md:
+
+Document the complete independent analysis of the
+provided dataset.
+
+4. DATASET MANAGEMENT
+
+Locate the attached filings.json file or its original
+downloaded copy and save an unchanged copy inside:
+
+D:\FileSure\data\filings.json
+
+Verify the copied file against this original fingerprint:
+
+File size: 3164 bytes
+
+SHA-256:
+ba2e47f2f4185975d3f34483f1397baf8e0a6db06c57d84d1baddd862dadff1c
+
+If it does not match, report the discrepancy before
+proceeding.
+
+Never modify the original dataset.
+
+5. INDEPENDENT DATA ANALYSIS
+
+Examine every record in the supplied JSON file.
+
+Do not assume the data is accurate, complete, consistent
+or chronologically ordered.
+
+Independently investigate:
+
+- Dataset structure and field definitions
+- Company history and significant business events
+- Financial reporting periods
+- Monetary units and conversions
+- Duplicate and conflicting information
+- Chronological inconsistencies
+- Missing information
+- Unexpected financial variations
+- Potentially misleading financial interpretations
+- Edge cases affecting calculations and visualization
+- Any additional hidden data quality problems
+
+For every issue identified, document:
+
+- Exact filing IDs
+- Original values
+- Description of the issue
+- Business impact
+- Proposed handling strategy
+- Justification
+- Whether the issue is confirmed or suspected
+
+Prepare a normalized year-wise financial table containing:
+
+- Financial year
+- Filing ID
+- Original monetary unit
+- Revenue in INR
+- Profit or loss in INR
+- Profit margin
+- Data quality observations
+
+Independently verify all financial calculations.
+
+Never silently correct suspicious data, invent missing
+values or discard relevant records.
+
+6. TECHNICAL APPROACH
+
+Potential technology stack:
+
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
+- Recharts
+- Lucide React
+- Vitest
+- GitHub
+- Vercel
+
+These are proposed technologies. We will finalize the
+stack after reviewing the requirements and UI references.
+
+Avoid unnecessary backend services, databases,
+authentication, microservices and runtime AI integrations.
+
+Keep the architecture proportional to a three-hour
+take-home assignment.
+
+7. DEVELOPMENT RULES
+
+- Follow incremental development.
+- Avoid unnecessary complexity.
+- Prefer readable and reusable code.
+- Avoid unnecessary dependencies.
+- Minimize repeated file modifications.
+- Avoid unrelated refactoring.
+- Do not blindly accept assumptions.
+- Explain important technical decisions.
+- Preserve genuine mistakes and their corrections.
+- Use meaningful milestone-based Git commits later.
+- Never rewrite Git history to conceal development changes.
+
+8. ENVIRONMENT VERIFICATION
+
+Check and report the installed versions of:
+
+- Node.js
+- npm
+- Git
+
+Do not install or upgrade anything during this phase.
+
+9. EXPECTED OUTPUT
+
+Provide a concise summary containing:
+
+- Verified local project path
+- Created folder structure
+- Dataset fingerprint verification
+- Environment verification
+- Dataset overview
+- Identified data quality problems
+- Normalized financial table
+- Recommended handling strategies
+- Decisions requiring review
+- Next recommended development phase
+
+Do not scaffold the application.
+Do not install dependencies.
+Do not implement UI components.
+Do not create a remote GitHub repository.
+Do not commit, push or deploy anything.
+
+Complete only workspace initialization, documentation
+and independent dataset analysis.
+
+Stop and wait for my review before proceeding.
